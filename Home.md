@@ -9,6 +9,11 @@ Open jdSimpleAutostart & tick Steam
 # How to make Discord autostart on boot silently?
 Open jdSimpleAutostart & tick Discord
 
+# Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
+GPU Screen Recorder offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
+
+If GPU Screen Recorder does not work for your hardware, than you have to rely on the other software like OBS, Kooha or included Gnome screencast (sorted by performance).
+
 # Should I keep the data when uninstalling an app in Gnome Software/Warehouse or not?
 My recommendation is to always delete the data when uninstalling, because this will assure that all app content is properly deleted.
 
