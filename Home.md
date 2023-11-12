@@ -1,5 +1,3 @@
-# FAQ
-
 # Why is Gidro-OS using Gnome Web as a default browser?
 It is used by default because Gnome Web offers:
 1. Native Adwaita design language, which suits GNOME DE the best & makes it consistent with other included apps
