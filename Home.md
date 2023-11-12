@@ -10,6 +10,7 @@ Open jdSimpleAutostart & tick Steam.
 Open jdSimpleAutostart & tick Discord.
 
 It is recommended to enable "Minimize to Tray" option in Discord Linux Settings too. This will put Discord to "Background Apps" in Quick Settings panel.
+
 Do not touch "Open Discord" option in Discord Linux Settings, as it will override this change.
 
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
