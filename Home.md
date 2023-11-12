@@ -4,10 +4,13 @@ Go to Gnome Web preferences, scroll down to Search Engines & select Google.
 If you wish, you can also enable "Google Search Suggestions" in Privacy tab.
 
 # How to make Steam autostart on boot silently?
-Open jdSimpleAutostart & tick Steam
+Open jdSimpleAutostart & tick Steam.
 
 # How to make Discord autostart on boot silently?
-Open jdSimpleAutostart & tick Discord
+Open jdSimpleAutostart & tick Discord.
+
+It is recommended to enable "Minimize to Tray" option in Discord Linux Settings too. This will put Discord to "Background Apps" in Quick Settings panel.
+Do not touch "Open Discord" option in Discord Linux Settings, as it will override this change.
 
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 GPU Screen Recorder offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
