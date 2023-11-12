@@ -1,5 +1,6 @@
 # How to set Google search as default in Gnome Web?
 Go to Gnome Web preferences, scroll down to Search Engines & select Google.
+
 If you wish, you can also enable "Google Search Suggestions" in Privacy tab.
 
 # How to make Steam autostart on boot silently?
@@ -7,3 +8,22 @@ Open jdSimpleAutostart & tick Steam
 
 # How to make Discord autostart on boot silently?
 Open jdSimpleAutostart & tick Discord
+
+# Should I keep the data when uninstalling an app in Gnome Software/Warehouse or not?
+My recommendation is to always delete the data when uninstalling, because this will assure that all app content is properly deleted.
+
+Only in some rare cases, when you want to backup some important data, you can keep the data on uninstall & backup it wherever you want.
+
+If you kept the data that you want to delete now, open Warehouse, hamburger menu, Manage Leftover Data than select which data you want to remove.
+
+# I uninstalled included app in Gidro-OS to use something else, but now I want to get back to it again. Why affected app has different defaults compared to when I used this app for the 1st time?
+This is because my post-setup script in installer sets modified defaults for Text Editor, Calculator, Clapper & Gnome Web.
+
+When you uninstall an app through Gnome Software or Warehouse, it will ask you if you wish to delete or keep the data. If you deleted the data, you will lose the changes that Gidro-OS implemented.
+
+To apply those changes again, please go into affected app preferences & change the setting manually as follows:
+
+- Set Text Editor to use Nokia Pure Text Regular font, disable Restore Session, use Kate/Kate Dark theme & highlight line numbers
+- Set Calculator to separate thousands
+- Set Clapper (Videos) to use Nokia Pure Text Regular font for subtitles
+- Gnome Web "Restore Tabs on Startup" disabled
