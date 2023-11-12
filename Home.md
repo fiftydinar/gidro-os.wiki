@@ -32,3 +32,6 @@ To apply those changes again, please go into affected app preferences & change t
 - Set Calculator to separate thousands
 - Set Clapper (Videos) to use Nokia Pure Text Regular font for subtitles
 - Gnome Web "Restore Tabs on Startup" disabled
+
+This is why I don't recommend uninstalling the included apps & this is something that should be solved upstream:
+https://github.com/flatpak/flatpak/issues/5579
