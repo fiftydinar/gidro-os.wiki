@@ -21,8 +21,6 @@ As an alternative solution, use [Cartridges](https://flathub.org/apps/hu.kramo.C
 Gidro-OS is currently not setup out-of-the-box to support Windows apps right away.
 While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that, some manual setup is needed.
 
-- Open Terminal
-- Run this command: `sudo flatpak override --filesystem=home com.usebottles.bottles`
 - Open Bottles. Create new Bottle in Application environment & name it "Apps".
 - Create new Bottle in Gaming environment & name it "Games".
 
