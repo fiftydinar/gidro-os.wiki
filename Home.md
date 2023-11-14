@@ -28,6 +28,8 @@ While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app,
 
 In following text, "Apps" & "Games" are environments.
 
+Not all Windows apps & games will work. Notably, Windows applications which are dependent & deeply tied to Windows-only processes (VPNs, kernel anti-cheats, anti-viruses etc.) will not work.
+
 Use Windows installers as much as possible, avoid archives/folders as much as you can for the ease of setup.
 
 When you open the Windows app/game installer, it will ask you in which environment you want to install app/game in (Apps or Games). After you select that, app/game installer will launch. Follow the usual steps & those apps will now appear in Bottles. To create desktop shortcut, go to Apps/Games, in Program list you will find the app you installed, press 3 dots on it & select "Add Desktop Entry".
