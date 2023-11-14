@@ -16,6 +16,41 @@ This is a [bug of Steam app](https://github.com/flathub/com.valvesoftware.Steam/
 
 As an alternative solution, use [Cartridges](https://flathub.org/apps/hu.kramo.Cartridges) app, which sorts all your games from various sources in a nice launcher. It has an available search function built into Gnome, so you can search for your game & launch it quickly, without entering the launcher & without having game shortcuts. This makes separation between normal/work apps & gaming apps better for less cluttering experience.
 
+# How to run + manage Windows apps & games outside of Steam?
+
+Gidro-OS is currently not setup out-of-the-box to support Windows apps right away.
+While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that, some manual setup is needed.
+
+- Open Terminal
+- Run this command: `sudo flatpak override --filesystem=home com.usebottles.bottles`
+- Open Bottles. Create new Bottle in Application environment & name it "Apps".
+- Create new Bottle in Gaming environment & name it "Games".
+
+In following text, "Apps" & "Games" are environments.
+
+Use Windows installers as much as possible, avoid archives/folders as much as you can for the ease of setup.
+
+When you open the Windows app/game installer, it will ask you in which environment you want to install app/game in (Apps or Games). After you select that, app/game installer will launch. Follow the usual steps & those apps will now appear in Bottles. To create desktop shortcut, go to Apps/Games, in Program list you will find the app you installed, press 3 dots on it & select "Add Desktop Entry".
+
+For apps/games which are in archived format, copy the downloaded folder/extracted archive, go to Bottles Apps/Games environment, press 3 dots in header bar, Browse files..., you will notice that file layout is similar to Windows. Copy folder to the file location it needs. To create app shortcut, you can click "Search for new programs" in 3 dot header bar & than select "Add Desktop Entry" for the program.
+
+If you use Cartridges app, it is recommended for Windows games to add them to Library by going to 3 dots on the Program & then select "Add to Library", instead of making an app shortcut. This will add those Windows games to Cartridges, while Windows apps won't get catched by it.
+
+If you use GOG or Epic Games, try [Heroic Games Launcher](com.heroicgameslauncher.hgl).
+
+If you use:
+- Origin
+- EA Launcher
+- Blizzard Battle.net
+- Ubisoft Connect
+- Star Citizen
+
+go to Bottles "Gaming" environment, Install Programs & than select the mentioned app.
+
+If you wish, you can also try Lutris as an popular & more capable alternative (with more complicated UI)
+
+This is the basic setup. For more details, please refer to official documentation of mentioned apps.
+
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
