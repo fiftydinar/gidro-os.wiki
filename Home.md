@@ -36,7 +36,7 @@ For apps/games which are in archived format, copy the downloaded folder/extracte
 
 If you use Cartridges app, it is recommended for Windows games to add them to Library by going to 3 dots on the Program & then select "Add to Library", instead of making an app shortcut. This will add those Windows games to Cartridges, while Windows apps won't get catched by it.
 
-If you use GOG or Epic Games, try [Heroic Games Launcher](https://flathub.org/apps/com.heroicgameslauncher.hgl).
+If you use GOG, Epic Games or Amazon Prime Gaming, try [Heroic Games Launcher](https://flathub.org/apps/com.heroicgameslauncher.hgl).
 
 If you use:
 - Origin
