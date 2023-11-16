@@ -47,7 +47,7 @@ If you use:
 
 go to Bottles "Gaming" environment, Install Programs & than select the mentioned app.
 
-If you wish, you can also try Lutris as an popular & more capable alternative (with more complicated UI)
+If you wish, you can also try Lutris as a popular & more capable alternative (with more complicated UI)
 
 This is the basic setup. For more details, please refer to official documentation of mentioned apps.
 
