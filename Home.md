@@ -51,6 +51,11 @@ If you wish, you can also try Lutris as a popular & more capable alternative (wi
 
 This is the basic setup. For more details, please refer to official documentation of mentioned apps.
 
+# Why do I see little "Wine System Tray" window with an app icon on it for some Windows apps?
+This is because Gnome does not ship system tray functionality by default & uses Background Apps functionality instead. Linux apps with system tray functionality are recognized as background apps, while Windows apps are not. Known affected apps are Battle.net launcher & Steam for Windows, among dozen others which implement system tray functionality.
+
+To mitigate that issue, you can install Gnome extension [Tray Icons Reloaded](https://extensions.gnome.org/extension/2890/tray-icons-reloaded/) in included [Extension Manager](https://flathub.org/apps/com.mattjakeman.ExtensionManager) app, which has support for Windows apps. However, this will show all apps in system tray which support it, including Linux apps like Steam or Discord. This makes top bar a bit more cluttered, so it's not an ideal solution. You can blacklist Linux apps from system tray, but you have to do it manually. There is not an automatic option to use system tray for Windows apps only.
+
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
