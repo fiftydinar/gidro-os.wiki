@@ -60,8 +60,6 @@ To mitigate that issue, you can install Gnome extension [Tray Icons Reloaded](ht
 
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
 
-This app does not work for Intel GPUs.
-
 If GPU Screen Recorder does not work for your hardware, than you have to rely on other software like [OBS](https://flathub.org/apps/com.obsproject.Studio), [Kooha](https://flathub.org/apps/io.github.seadve.Kooha) or built-in Gnome screencast (sorted by performance).
 
 # Should I keep the data when uninstalling an app in Gnome Software/Warehouse or not?
