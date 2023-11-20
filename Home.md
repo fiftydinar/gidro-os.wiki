@@ -84,3 +84,11 @@ To apply those changes again, please go into affected app preferences & change t
 - Gnome Web "Restore Tabs on Startup" disabled
 
 This is why I don't recommend uninstalling the included apps & [this is something that should be solved upstream](https://github.com/flatpak/flatpak/issues/5579).
+
+# How to reset Gidro-OS settings to factory defaults?
+Go to Terminal & apply this command:
+
+`just factory-reset`
+
+This will reset all Gidro-OS settings to defaults.
+It won't remove or modify apps you installed, it will just reset OS settings to defaults.
