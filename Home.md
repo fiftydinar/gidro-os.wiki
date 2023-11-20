@@ -4,11 +4,16 @@ Go to Gnome Web preferences, scroll down to Search Engines & select Google.
 
 If you wish, you can also enable "Google Search Suggestions" in Privacy tab.
 
-# How to make Discord run in background when closed?
+# How to disable autostart of Steam, Discord or Telegram?
 
-Go to Discord, settings, than enable "Minimize to Tray" option in Discord Linux Settings. This will put Discord to "Background Apps" in Quick Settings panel.
+While I would like this operation to be supported, currently it's not.
 
-Do not touch "Open Discord" option in Discord Linux Settings, as it is handled by the OS.
+It requires the user to be aware of the change he made on top of the Gidro-OS, which is something I want to avoid.
+
+It is more annoying that you have to constantly open those affected apps for notification/updating functionality, than to quit them whenever you don't need them.
+
+This would get solved if upstream offered universal notification service which all apps would use & which Android devices have implemented.
+That way, apps are only running minimally enough to ping the notification service when needed & do not run fully, wasting resources, like now.
 
 # Why Steam game shorcuts are not created in app menu when selected?
 
