@@ -83,11 +83,41 @@ To apply those changes again, please go into affected app preferences & change t
 - Set Clapper (Videos) to use Nokia Pure Text Regular font for subtitles
 - Gnome Web "Restore Tabs on Startup" disabled
 
-This is why I don't recommend uninstalling the included apps & [this is something that should be solved upstream](https://github.com/flatpak/flatpak/issues/5579).
+This is why I don't recommend uninstalling the included apps & [this is something that needs to be solved upstream](https://github.com/flatpak/flatpak/issues/5579).
 
+# Should I use "rpm-ostree install" to install some applications?
+You should not use that, as the primary & only supported installation method for applications is using Gnome Software for installing flatpaks.
+
+It directly collides with the philosophy, usage & reliability of Fedora Silverblue system, which Gidro-OS is based on.
+
+This process is also called "layering".
+
+I will not support issues which indicate the usage of layering.
+
+# Should I use distroboxes for installation of those applications instead?
+That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.
+
+You can use it, but I cannot help around distrobox issues.
+
+However, users with distroboxes can make issues regarding anything else not related to distrobox.
+
+# Some guides/advices want me to modify some files in /etc folder. Should I do that?
+You should not modify anything inside /etc folder & it's subfolders, as those modifications will override Gidro-OS changes & behavior. This operation is not supported & should be done only by advanced users, who can remember to revert the modifications they did manually to Gidro-OS defaults.
+
+This includes installing anything from copr or other 3rd party repos.
+
+Take a note that you won't get support if you modified some stuff in /etc folder.
+
+Ideally, this would be solved by requiring users to automatically reset /etc modifications done by them.
+But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
+ 
 # How to reset all Gidro-OS settings to factory defaults?
 Go to Terminal & apply this command:
 
 `just factory-reset`
 
+Restart your system.
+
 It won't remove or modify apps you installed, it will just reset OS settings to defaults.
+
+For some reason, there are 2 keyboard layouts present after factory reset: Serbian Latin (QWERTY) & USA. Serbian layout should be present only. Remove USA layout in Settings, Keyboard, Input Sources if it bothers you.
