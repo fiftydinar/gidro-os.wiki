@@ -90,5 +90,4 @@ Go to Terminal & apply this command:
 
 `just factory-reset`
 
-This will reset all Gidro-OS settings to defaults.
 It won't remove or modify apps you installed, it will just reset OS settings to defaults.
