@@ -57,9 +57,14 @@ If you wish, you can also try Lutris as a popular & more capable alternative (wi
 This is the basic setup. For more details, please refer to official documentation of mentioned apps.
 
 # Why do I see little "Wine System Tray" window with an app icon on it for some Windows apps?
+
 This is because Gnome does not ship system tray functionality by default & uses Background Apps functionality instead. Linux apps with system tray functionality are recognized as background apps, while Windows apps are not. Known affected apps are Battle.net launcher & Steam for Windows, among dozen others which implement system tray functionality.
 
 To mitigate that issue, you can install Gnome extension [Tray Icons Reloaded](https://extensions.gnome.org/extension/2890/tray-icons-reloaded/) in included [Extension Manager](https://flathub.org/apps/com.mattjakeman.ExtensionManager) app, which has support for Windows apps. However, this will show all apps in system tray which support it, including Linux apps like Steam or Discord. This makes top bar a bit more cluttered, so it's not an ideal solution. You can blacklist Linux apps from system tray, but you have to do it manually. There is not an automatic option to use system tray for Windows apps only.
+
+There is a possibility that system tray functionality breaks VRR (Variable Refresh Rate).
+
+Take in mind that tray icon functionality in 1 form or another is not supported by Gidro-OS, so Github issues will not get support.
 
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 
@@ -97,7 +102,7 @@ It directly collides with the philosophy, usage & reliability of Fedora Silverbl
 
 This process is also called "layering".
 
-I will not support issues which indicate the usage of layering.
+I will not support Github issues which indicate the usage of layering.
 
 # Should I use distroboxes for installation of those applications instead?
 That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.
@@ -107,6 +112,7 @@ You can use it, but I cannot help around distrobox issues.
 However, users with distroboxes can make issues regarding anything else not related to distrobox.
 
 # Some guides/advices want me to modify some files in /etc folder. Should I do that?
+
 You should not modify anything inside /etc folder & it's subfolders, as those modifications will override Gidro-OS changes & behavior. This operation is not supported & should be done only by advanced users, who can remember to revert the modifications they did manually to Gidro-OS defaults.
 
 This includes installing anything from copr or other 3rd party repos.
@@ -117,6 +123,7 @@ Ideally, this would be solved by requiring users to automatically reset /etc mod
 But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
  
 # How to reset all Gidro-OS settings to factory defaults?
+
 Go to Terminal & apply this command:
 
 `just factory-reset`
