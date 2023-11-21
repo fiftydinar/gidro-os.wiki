@@ -15,16 +15,30 @@ It is more annoying that you have to constantly open those affected apps for not
 This would get solved if upstream offered universal notification service which all apps would use & which Android devices have implemented.
 That way, apps are only running minimally enough to ping the notification service when needed & do not run fully, wasting resources, like now.
 
-# Why Steam game shorcuts are not created in app menu when selected?
+# Why Steam game shortcuts are not created in app menu when selected?
 
 This is a [bug of Steam app](https://github.com/flathub/com.valvesoftware.Steam/issues/85), which must be solved directly upstream by Valve.
 
 As an alternative solution, use [Cartridges](https://flathub.org/apps/hu.kramo.Cartridges) app, which sorts all your games from various sources in a nice launcher. It has an available search function built into Gnome, so you can search for your game & launch it quickly, without entering the launcher & without having game shortcuts. This makes separation between normal/work apps & gaming apps better for less cluttering experience.
 
+# Why should I use Steam primarily for running Windows games compared to other solutions?
+
+Steam has shader cache precompiling built-in, which can help with some games stuttering (needed rarely these days, thanks to Mesa GPL support).
+
+Steam automatically updates Proton when using Proton Experimental.
+
+Steam automatically manages separate wine prefixes when installing games.
+
+Steam automatically installs specific Windows dependencies needed for games.
+
+Steam is generally more reliable
+
 # How to run + manage Windows apps & games outside of Steam?
 
-Gidro-OS is currently not setup out-of-the-box to support Windows apps right away.
-While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that, some manual setup is needed.
+If you use GOG, Epic Games or Amazon Prime Gaming, use [Heroic Games Launcher](https://flathub.org/apps/com.heroicgameslauncher.hgl).
+
+Gidro-OS is currently not setup out-of-the-box to support manual Windows apps installation right away.
+While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that, manual setup is needed.
 
 - Open Bottles. Create new Bottle in Application environment & name it "Apps".
 - Create new Bottle in Gaming environment & name it "Games".
@@ -35,13 +49,11 @@ Not all Windows apps & games will work. Notably, Windows applications which are 
 
 Use Windows installers as much as possible, avoid archives/folders as much as you can for the ease of setup.
 
-When you open the Windows app/game installer, it will ask you in which environment you want to install app/game in (Apps or Games). After you select that, app/game installer will launch. Follow the usual steps & those apps will now appear in Bottles. To create desktop shortcut, go to Apps/Games, in Program list you will find the app you installed, press 3 dots on it & select "Add Desktop Entry".
+When you download the Windows app/game installer, copy those files to Bottles environment location by going to Bottles Apps/Games environment, pressing 3 dots in header bar, Browse files.... I usually put it in C:/Users/Gidro-OS-User/Downloads folder. When you open the app/installer, it will ask you in which environment you want to install app/game in (Apps or Games). After you select that, app/game installer will launch. Follow the usual steps & those apps will now appear in Bottles. To create desktop shortcut, go to Apps/Games, in Program list you will find the app you installed, press 3 dots on it & select "Add Desktop Entry".
 
-For apps/games which are in archived format, copy the downloaded folder/extracted archive, go to Bottles Apps/Games environment, press 3 dots in header bar, Browse files..., you will notice that file layout is similar to Windows. Copy folder to the file location it needs. To create app shortcut, you can click "Search for new programs" in 3 dot header bar & than select "Add Desktop Entry" for the program.
+For apps/games which are in archived format, copy the downloaded folder/extracted archive, go to Bottles Apps/Games environment, press 3 dots in header bar, Browse files... Copy folder to the file location it needs. To create app shortcut, click "Add Shortcuts", navigate to the executable you want, you will see the listed app, press 3 dots on it & select "Add Desktop Entry".
 
-If you use Cartridges app, it is recommended for Windows games to add them to Library by going to 3 dots on the Program & then select "Add to Library", instead of making an app shortcut. This will add those Windows games to Cartridges, while Windows apps won't get catched by it.
-
-If you use GOG, Epic Games or Amazon Prime Gaming, try [Heroic Games Launcher](https://flathub.org/apps/com.heroicgameslauncher.hgl).
+If you use Cartridges app, it is recommended for Windows games to add them to Library by going to 3 dots on the Program & then select "Add to Library", instead of making an app shortcut. This will add those Windows games to Cartridges, while Windows apps won't get cached by it.
 
 If you use:
 - Origin
