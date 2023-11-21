@@ -4,7 +4,7 @@ Go to Gnome Web preferences, scroll down to Search Engines & select Google.
 
 If you wish, you can also enable "Google Search Suggestions" in Privacy tab.
 
-# How to disable autostart of Steam, Discord or Telegram?
+# How to disable autostart of Steam, Discord, Telegram or Deluge?
 
 While I would like this operation to be supported, currently it's not.
 
@@ -14,6 +14,14 @@ It is more annoying that you have to constantly open those affected apps for not
 
 This would get solved if upstream offered universal notification service which all apps would use & which Android devices have implemented.
 That way, apps are only running minimally enough to ping the notification service when needed & do not run fully, wasting resources, like now.
+
+# Which torrent client should I use, which has silent autostart & background support?
+
+You should use [Deluge](https://flathub.org/apps/org.deluge_torrent.deluge).
+
+Other apps like [Fragments](https://flathub.org/apps/de.haeckerfelix.Fragments), [qBittorrent](https://flathub.org/apps/org.qbittorrent.qBittorrent) & [Transmission](https://flathub.org/apps/com.transmissionbt.Transmission) don't support that. They either believe that Gnome does not support that functionality (in their sense, system tray, which is true) & [Fragments developer ideologically believes that Background apps should not be endorsed by Fragments because of potential unnoticed constant network usage for countries where VPN is needed for illegal stuff.](https://gitlab.gnome.org/World/Fragments/-/issues/30#note_1909051) Background app support was a problem before, but now it's not since Gnome implemented it. Ideally, apps would use that native protocol, but anything that has system tray support & closing apps to system tray support will work well with it.
+
+My opinion is that lack of that functionality is harming the torrent community & torrents itself, because of much higher chance of quitting the app after downloading torrent, where seeding did not perform fully or at all. Seeding is the operation which should be persistent, not interrupted. While you can leave the app in the workspace all the time, it is very impractical & it gets in your way, as opposed to Gnome's philosophy of getting out of your way. Why should you have non-interacting working app in a workspace when you can access it in the Background Apps panel?
 
 # Why Steam game shortcuts are not created in app menu when selected?
 
