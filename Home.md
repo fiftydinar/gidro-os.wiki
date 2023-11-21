@@ -31,11 +31,12 @@ Steam automatically manages separate wine prefixes when installing games.
 
 Steam automatically installs specific Windows dependencies needed for games.
 
-Steam is generally more reliable
+Steam is generally more reliable.
 
 # How to run + manage Windows apps & games outside of Steam?
 
 If you use GOG, Epic Games or Amazon Prime Gaming, use [Heroic Games Launcher](https://flathub.org/apps/com.heroicgameslauncher.hgl).
+While not better than Steam's implementation, it is much better compared to other solutions.
 
 Gidro-OS is currently not setup out-of-the-box to support manual Windows apps installation right away.
 While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that, manual setup is needed.
@@ -66,7 +67,9 @@ go to Bottles "Gaming" environment, Install Programs & than select the mentioned
 
 If you wish, you can also try Lutris as a popular & more capable alternative (with more complicated UI)
 
-This is the basic setup. For more details, please refer to official documentation of mentioned apps.
+This setup is not ideal, as it does not involve creating separate prefixes per app, which is more reliable, but in this manual work, much more time-consuming. It does not automatically download & install dependencies for most affected apps (Bottles has only 21 Installer apps supported, while Lutris is much better there). If app/game installer doesn't automatically install dependencies, than you will have to install them manually.
+
+For more details, please refer to official documentation of mentioned apps.
 
 # Why do I see little "Wine System Tray" window with an app icon on it for some Windows apps?
 
