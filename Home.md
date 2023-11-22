@@ -48,8 +48,8 @@ While not better than Steam's implementation, it is much better compared to othe
 
 For apps/games with 3rd party non-launcher source, the best way is to use LinuxRuleZ app & game releases, which has an easy bash Zenity installer. It packs all needed dependencies inside a game folder, including a tested working wine prefix, so you don't have to do this manually like with Bottles/Lutris. For install location, I recommend to use $HOME/.local/share/Games-gidro. To uninstall the app/game, run uninstall.sh in app/game location. Just a note that I won't tell the way on how to get those releases, as most stuff from there is piracy. Use web search to find out how. I will just say that it requires an user registration & that it's a torrent download, so seed it. I mentioned this guide because LinuxRuleZ packs some legal free apps/games too, including Linux apps/games, which are not available on Flathub & for people who want to avoid distrobox.
 
-Gidro-OS is currently not setup out-of-the-box to support manual Windows apps installation right away.
-While I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that, manual setup is needed.
+If LinuxRuleZ doesn't have an app/game available, than you need to resort to this method mentioned below.
+I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that.
 
 - Open Bottles. Create new Bottle in Application environment & name it "Apps".
 - Create new Bottle in Gaming environment & name it "Games".
