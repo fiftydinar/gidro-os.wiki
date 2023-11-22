@@ -35,11 +35,23 @@ Steam has shader cache precompiling built-in, which can help with some games stu
 
 Steam automatically updates Proton when using Proton Experimental.
 
-Steam automatically manages separate wine prefixes when installing games.
+Steam automatically manages separate wine prefixes when installing games (which is more reliable).
 
-Steam automatically installs specific Windows dependencies needed for games.
+Steam automatically installs Windows dependencies needed for games (thanks to Steamworks Common Redistributables).
 
-Steam is generally more reliable.
+Steam is generally more reliable overall.
+
+# How to play Windows games using Steam?
+
+Go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton Experimental.
+
+# Is it possible to improve Windows games experience when playing them on Steam?
+
+Install [Proton-GE.](https://github.com/GloriousEggroll/proton-ge-custom)
+
+Use [ProtonPlus](https://flathub.org/apps/com.vysp3r.ProtonPlus), which does that process automatically for you. After that, go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
+
+Downside of this is that Proton-GE doesn't have automatic updates, so you would have update it manually. While flatpak release of Proton-GE is available, it does not offer the good experience due to quality of the packaging.
 
 # How to run + manage Windows apps & games outside of Steam?
 
