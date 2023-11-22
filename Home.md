@@ -49,6 +49,10 @@ Go to Steam settings, Compatibility, tick "Enable Steam Play for all other title
 
 Yes. Use Proton-GE, which is included in Gidro-OS.
 
+Go to Terminal, than apply this command:
+
+`just install-protonge`
+
 Go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
 
 Downside is that you always have to manually select the newer version of Proton-GE in Steam settings when it comes out.
