@@ -59,7 +59,7 @@ If it says: "ls: cannot access 'GE-Proton*': No such file or directory" on delet
 
 Now go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
 
-Downside is that you always have to manually select the newer version of Proton-GE in Steam settings when it comes out.
+Downside is that you always have to redo this setup if you want to use newer Proton-GE version.
 
 However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
