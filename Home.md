@@ -51,9 +51,9 @@ Yes. Use Proton-GE, which is included in Gidro-OS.
 
 Go to Terminal, than apply these commands:
 
-`just delete-old-protonge`
-
 `just install-protonge`
+
+`just delete-old-protonge`
 
 If it says: "ls: cannot access 'GE-Proton*': No such file or directory" on deleting old Proton-GEs, that's fine, since you don't have any Proton-GE installed.
 
