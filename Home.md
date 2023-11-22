@@ -55,6 +55,10 @@ Downside is that you always have to manually select the newer version of Proton-
 
 However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
+It is recommended to do this every 3-6 months until solution is implemented: To save storage, you can remove all old versions of Proton-GE & keep the latest one by running this command in Terminal:
+
+`just delete-old-protonge`
+
 # How to run + manage Windows apps & games outside of Steam?
 
 If you use GOG, Epic Games or Amazon Prime Gaming, use [Heroic Games Launcher](https://flathub.org/apps/com.heroicgameslauncher.hgl).
