@@ -43,7 +43,17 @@ Steam is generally more reliable overall.
 
 # How to play Windows games using Steam?
 
+Go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton Experimental.
+
+# Is it possible to improve Windows gaming experience on Steam?
+
+Yes. Use Proton-GE, which is included in Gidro-OS.
+
 Go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
+
+Downside is that you always have to manually select the newer version of Proton-GE in Steam settings when it comes out.
+
+However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
 # How to run + manage Windows apps & games outside of Steam?
 
