@@ -125,18 +125,6 @@ Only in some rare cases, when you want to backup some important data, you can ke
 
 If you kept the data that you want to delete now, open Warehouse, hamburger menu, Manage Leftover Data than select which data you want to remove.
 
-# I uninstalled included app in Gidro-OS to use something else, but now I want to get back to it again. Why affected app has different defaults compared to when I used this app for the 1st time?
-
-This is because my post-setup script in installer sets modified defaults for Text Editor, Calculator, Clapper, Gnome Web & G4Music.
-
-When you uninstall an app through Gnome Software or Warehouse, it will ask you if you wish to delete or keep the data. If you deleted the data, you will lose the changes that Gidro-OS implemented.
-
-To apply those changes again, go to Terminal & apply this command:
-
-`just post-setup-user`
-
-This is why I don't recommend uninstalling the included apps & [this is something that needs to be solved upstream](https://github.com/flatpak/flatpak/issues/5579).
-
 # Should I use "rpm-ostree install" to install some applications?
 You should not use that, as the primary & only supported installation method for applications is using Gnome Software for installing flatpaks.
 
@@ -175,3 +163,13 @@ Restart your system.
 It won't remove or modify apps you installed, it will just reset OS settings to defaults.
 
 For some reason, there are 2 keyboard layouts present after factory reset: Serbian Latin (QWERTY) & USA. Serbian layout should be present only. Remove USA layout in Settings, Keyboard, Input Sources if it bothers you.
+
+# How to reset settings for included Gidro-OS apps to factory defaults?
+
+Go to Terminal & apply this command:
+
+`just post-setup-user`
+
+This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
+
+This will not delete app data for those apps, so it is safe to use.
