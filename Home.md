@@ -127,16 +127,13 @@ If you kept the data that you want to delete now, open Warehouse, hamburger menu
 
 # I uninstalled included app in Gidro-OS to use something else, but now I want to get back to it again. Why affected app has different defaults compared to when I used this app for the 1st time?
 
-This is because my post-setup script in installer sets modified defaults for Text Editor, Calculator, Clapper & Gnome Web.
+This is because my post-setup script in installer sets modified defaults for Text Editor, Calculator, Clapper, Gnome Web & G4Music.
 
 When you uninstall an app through Gnome Software or Warehouse, it will ask you if you wish to delete or keep the data. If you deleted the data, you will lose the changes that Gidro-OS implemented.
 
-To apply those changes again, please go into affected app preferences & change the setting manually as follows:
+To apply those changes again, go to Terminal & apply this command:
 
-- Set Text Editor to use Nokia Pure Text Regular font, disable Restore Session, use Kate/Kate Dark theme & highlight line numbers
-- Set Calculator to separate thousands
-- Set Clapper (Videos) to use Nokia Pure Text Regular font for subtitles
-- Gnome Web "Restore Tabs on Startup" disabled
+`just post-setup-user`
 
 This is why I don't recommend uninstalling the included apps & [this is something that needs to be solved upstream](https://github.com/flatpak/flatpak/issues/5579).
 
