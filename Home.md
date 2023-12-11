@@ -164,7 +164,7 @@ It won't remove or modify apps you installed, it will just reset OS settings to 
 
 For some reason, there are 2 keyboard layouts present after factory reset: Serbian Latin (QWERTY) & USA. Serbian layout should be present only. Remove USA layout in Settings, Keyboard, Input Sources if it bothers you.
 
-# How to reset settings for included Gidro-OS apps to factory defaults?
+# How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
 
