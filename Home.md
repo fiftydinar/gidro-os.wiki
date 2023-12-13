@@ -151,6 +151,30 @@ Take a note that you won't get support if you modified some stuff in /etc folder
 
 Ideally, this would be solved by requiring users to automatically reset /etc modifications done by them.
 But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
+
+# How to apply "Hide GRUB text output on boot" config?
+
+Go to Terminal & apply this command:
+
+`just hide-grub`
+
+Restart your system.
+
+To revert to defaults, go to Terminal & apply this command:
+
+`just unhide-grub`
+
+Restart your system.
+
+# How to apply "Hide close button from windows" config?
+
+Go to Terminal & apply this command:
+
+`just hide-close-button`
+
+To revert to defaults, go to Terminal & apply this command:
+
+`just unhide-close-button`
  
 # How to reset all Gidro-OS settings to factory defaults?
 
