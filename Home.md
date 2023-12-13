@@ -158,13 +158,9 @@ Go to Terminal & apply this command:
 
 `just hide-grub`
 
-Restart your system.
-
 To revert to defaults, go to Terminal & apply this command:
 
 `just unhide-grub`
-
-Restart your system.
 
 # How to apply "Hide close button from windows" config?
 
