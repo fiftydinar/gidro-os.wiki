@@ -172,6 +172,16 @@ To revert to defaults, go to Terminal & apply this command:
 
 `just unhide-close-button`
  
+# How to reset settings for modified Gidro-OS apps to factory defaults?
+
+Go to Terminal & apply this command:
+
+`just post-setup-user`
+
+This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
+
+This will not delete app data for those apps, so it is safe to use.
+
 # How to reset all Gidro-OS settings to factory defaults?
 
 Go to Terminal & apply this command:
@@ -183,13 +193,3 @@ Restart your system.
 It won't remove or modify apps you installed, it will just reset OS settings to defaults.
 
 For some reason, there are 2 keyboard layouts present after factory reset: Serbian Latin (QWERTY) & USA. Serbian layout should be present only. Remove USA layout in Settings, Keyboard, Input Sources if it bothers you.
-
-# How to reset settings for modified Gidro-OS apps to factory defaults?
-
-Go to Terminal & apply this command:
-
-`just post-setup-user`
-
-This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
-
-This will not delete app data for those apps, so it is safe to use.
