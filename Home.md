@@ -180,7 +180,9 @@ Go to Terminal & apply this command:
 
 This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
 
-This will not delete app data for those apps, so it is safe to use.
+Deleting app data only for those apps are reverting Gidro-OS modifications, so this additional command is needed.
+
+This will not delete app data for those apps, so it is safe to use in all conditions.
 
 # How to reset all Gidro-OS settings to factory defaults?
 
