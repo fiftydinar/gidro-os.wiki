@@ -107,15 +107,13 @@ This is because Gnome does not ship system tray functionality by default & uses 
 
 To mitigate that issue, you can install Gnome extension [Tray Icons Reloaded](https://extensions.gnome.org/extension/2890/tray-icons-reloaded/) in included [Extension Manager](https://flathub.org/apps/com.mattjakeman.ExtensionManager) app, which has support for Windows apps. However, this will show all apps in system tray which support it, including Linux apps like Steam or Discord. This makes top bar a bit more cluttered, so it's not an ideal solution. You can blacklist Linux apps from system tray, but you have to do it manually. There is not an automatic option to use system tray for Windows apps only.
 
-There is a possibility that system tray functionality breaks VRR (Variable Refresh Rate).
-
 Take in mind that tray icon functionality in 1 form or another is not supported by Gidro-OS, so Github issues will not get support.
 
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
 
-If GPU Screen Recorder does not work for your hardware, than you have to rely on other software like [OBS](https://flathub.org/apps/com.obsproject.Studio), [Kooha](https://flathub.org/apps/io.github.seadve.Kooha) or built-in Gnome screencast (sorted by performance).
+If GPU Screen Recorder does not work for your hardware or you want more functionality, than you have to rely on other software like [OBS](https://flathub.org/apps/com.obsproject.Studio), [Kooha](https://flathub.org/apps/io.github.seadve.Kooha) or built-in Gnome screencast (sorted by performance).
 
 # Should I keep the data when uninstalling an app in Gnome Software/Warehouse or not?
 
@@ -193,5 +191,3 @@ Go to Terminal & apply this command:
 Restart your system.
 
 It won't remove or modify apps you installed, it will just reset OS settings to defaults.
-
-For some reason, there are 2 keyboard layouts present after factory reset: Serbian Latin (QWERTY) & USA. Serbian layout should be present only. Remove USA layout in Settings, Keyboard, Input Sources if it bothers you.
