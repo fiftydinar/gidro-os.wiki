@@ -186,7 +186,7 @@ This will not delete app data for those apps, so it is safe to use in all condit
 
 Go to Terminal & apply this command:
 
-`just factory-reset`
+`just factory-reset-all-settings`
 
 Restart your system.
 
