@@ -154,7 +154,7 @@ But that is not currently supported & [upstream needs to jump in with the fix.](
 
 Go to Terminal & apply this command:
 
-`ujust configure-grub`
+`ujust hiding-grub`
 
 Select option:
 
