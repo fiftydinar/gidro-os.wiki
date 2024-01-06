@@ -49,17 +49,17 @@ Go to Steam settings, Compatibility, tick "Enable Steam Play for all other title
 
 Yes. Use Proton-GE, which is included in Gidro-OS.
 
-Go to Terminal, than apply these commands:
+Go to Terminal, than apply this commands:
 
-`ujust install-protonge`
+`ujust proton-ge`
 
-`ujust delete-old-protonge`
+Select option:
 
-If it says: "ls: cannot access 'GE-Proton*': No such file or directory" on deleting old Proton-GEs, that's fine, since you don't have any Proton-GE installed.
+`Install`
 
 Now go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
 
-Downside is that you always have to redo this setup if you want to use newer Proton-GE version.
+Downside is that you always have to redo this setup if you want to use newer Proton-GE version, including `Remove old Proton-GE` option to avoid storage space filling-up.
 
 However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
@@ -154,22 +154,30 @@ But that is not currently supported & [upstream needs to jump in with the fix.](
 
 Go to Terminal & apply this command:
 
-`ujust hide-grub`
+`ujust configure-grub`
 
-To revert to defaults, go to Terminal & apply this command:
+Select option:
 
-`ujust unhide-grub`
+`Enable`
+
+To revert to defaults, select this option:
+
+`Disable (Default)`
 
 # How to apply "Hide close button from windows" config?
 
 Go to Terminal & apply this command:
 
-`ujust hide-close-button`
+`ujust configure-close-button`
 
-To revert to defaults, go to Terminal & apply this command:
+Select option:
 
-`ujust unhide-close-button`
- 
+`Disable`
+
+To revert to defaults, select this option:
+
+`Enable (Default)`
+
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
@@ -186,7 +194,11 @@ This will not delete app data for those apps, so it is safe to use in all condit
 
 Go to Terminal & apply this command:
 
-`ujust factory-reset-all-settings`
+`ujust factory-reset`
+
+Select option:
+
+`Factory-reset all settings`
 
 Restart your system.
 
