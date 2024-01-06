@@ -51,9 +51,9 @@ Yes. Use Proton-GE, which is included in Gidro-OS.
 
 Go to Terminal, than apply these commands:
 
-`just install-protonge`
+`ujust install-protonge`
 
-`just delete-old-protonge`
+`ujust delete-old-protonge`
 
 If it says: "ls: cannot access 'GE-Proton*': No such file or directory" on deleting old Proton-GEs, that's fine, since you don't have any Proton-GE installed.
 
@@ -154,27 +154,27 @@ But that is not currently supported & [upstream needs to jump in with the fix.](
 
 Go to Terminal & apply this command:
 
-`just hide-grub`
+`ujust hide-grub`
 
 To revert to defaults, go to Terminal & apply this command:
 
-`just unhide-grub`
+`ujust unhide-grub`
 
 # How to apply "Hide close button from windows" config?
 
 Go to Terminal & apply this command:
 
-`just hide-close-button`
+`ujust hide-close-button`
 
 To revert to defaults, go to Terminal & apply this command:
 
-`just unhide-close-button`
+`ujust unhide-close-button`
  
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
 
-`just post-setup-user`
+`ujust post-setup-user`
 
 This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
 
@@ -186,7 +186,7 @@ This will not delete app data for those apps, so it is safe to use in all condit
 
 Go to Terminal & apply this command:
 
-`just factory-reset-all-settings`
+`ujust factory-reset-all-settings`
 
 Restart your system.
 
