@@ -59,7 +59,7 @@ To uninstall Proton-GE, apply this command:
 
 `ujust proton-ge uninstall`
 
-Downside is that you always have to redo this setup if you want to use newer Proton-GE version, including `ujust proton-ge remove-old` option to avoid storage space filling-up.
+Downside is that you always have to redo this setup if you want to use newer Proton-GE version, including `ujust proton-ge remove-old` command to avoid storage space filling-up.
 
 However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
