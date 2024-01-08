@@ -49,17 +49,17 @@ Go to Steam settings, Compatibility, tick "Enable Steam Play for all other title
 
 Yes. Use Proton-GE, which is included in Gidro-OS.
 
-Go to Terminal, than apply this commands:
+Go to Terminal, than apply this command:
 
-`ujust proton-ge`
-
-Select option:
-
-`Install`
+`ujust proton-ge install`
 
 Now go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
 
-Downside is that you always have to redo this setup if you want to use newer Proton-GE version, including `Remove old Proton-GE` option to avoid storage space filling-up.
+To uninstall Proton-GE, apply this command:
+
+`ujust proton-ge uninstall`
+
+Downside is that you always have to redo this setup if you want to use newer Proton-GE version, including `ujust proton-ge remove-old` option to avoid storage space filling-up.
 
 However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
@@ -154,35 +154,27 @@ But that is not currently supported & [upstream needs to jump in with the fix.](
 
 Go to Terminal & apply this command:
 
-`ujust hiding-grub`
+`ujust configure-grub hide`
 
-Select option:
+To revert to defaults, apply this command:
 
-`Enable`
-
-To revert to defaults, select this option:
-
-`Disable (Default)`
+`ujust configure-grub unhide`
 
 # How to apply "Hide close button from windows" config?
 
 Go to Terminal & apply this command:
 
-`ujust configure-close-button`
+`ujust configure-close-button hide`
 
-Select option:
+To revert to defaults, apply this command:
 
-`Disable`
-
-To revert to defaults, select this option:
-
-`Enable (Default)`
+`ujust configure-close-button unhide`
 
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
 
-`ujust post-setup-user`
+`ujust factory-reset apps-gidro-os`
 
 This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
 
@@ -190,16 +182,10 @@ Deleting app data only for those apps are reverting Gidro-OS modifications, so t
 
 This will not delete app data for those apps, so it is safe to use in all conditions.
 
-# How to reset all Gidro-OS settings to factory defaults?
+# How to reset Gidro-OS completely to factory defaults?
 
 Go to Terminal & apply this command:
 
-`ujust factory-reset`
-
-Select option:
-
-`Factory-reset all settings`
+`ujust factory-reset all`
 
 Restart your system.
-
-It won't remove or modify apps you installed, it will just reset OS settings to defaults.
