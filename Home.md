@@ -69,7 +69,10 @@ If you use GOG, Epic Games or Amazon Prime Gaming, use [Heroic Games Launcher](h
 While not better than Steam's implementation, it is much better compared to other solutions.
 
 For apps/games which do not use launcher, check out below.
-I included [Bottles](https://flathub.org/apps/com.usebottles.bottles) app, which is responsible for that.
+
+Take in mind that this solution is not the best & I'm looking to improve this in the future.
+
+Install [Bottles](https://flathub.org/apps/com.usebottles.bottles) app from Gnome Software, which is responsible for that.
 
 - Open Bottles. Create new Bottle in Application environment & name it "Apps".
 - Create new Bottle in Gaming environment & name it "Games".
