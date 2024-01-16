@@ -49,19 +49,21 @@ Go to Steam settings, Compatibility, tick "Enable Steam Play for all other title
 
 Yes. Use Proton-GE, which is included in Gidro-OS.
 
-Go to Terminal, than apply this command:
+Go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
 
-`ujust proton-ge install`
+Downside is that you always have to redo this setup if you want to use newer Proton-GE version. To update to latest version, apply this command:
 
-Now go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select Proton-GE.
+`ujust proton-ge update`
+
+`ujust proton-ge remove-old` (Don't use this command if you want to keep some specific Proton-GE version. In this case, delete Proton-GE's you don't need manually)
+
+Go to Steam settings, Compatibility, tick "Enable Steam Play for all other titles" & select updated Proton-GE.
 
 To uninstall Proton-GE, apply this command:
 
 `ujust proton-ge uninstall`
 
-Downside is that you always have to redo this setup if you want to use newer Proton-GE version, including `ujust proton-ge remove-old` command to avoid storage space filling-up.
-
-However, you can use Proton-GE if Proton Experimental is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
+You can also use Proton-GE combined with Proton Experimental when something is not working for the specific game, by going to that game properties in Library, Compatibility, ticking "Force the use of a specific Steam Play compatibility tool" & selecting Proton-GE.
 
 # How to run + manage Windows apps & games outside of Steam?
 
