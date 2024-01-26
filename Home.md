@@ -1,8 +1,14 @@
-# How to set Google search as default in Gnome Web?
+# How to set Google search as default in LibreWolf?
 
-Go to Gnome Web preferences, scroll down to Search Engines & select Google.
+Go to
 
-If you wish, you can also enable "Google Search Suggestions" in Privacy tab.
+https://www.linuxmint.com/searchengines.php
+
+Scroll down.
+
+In "Other search engines" you will find Google icon. Click on it. Right-click on address-bar, Select "Add Google".
+
+After that, go to Firefox settings, Search section. Select Google as default search engine (in Private windows too if you prefer).
 
 # How to disable autostart of Steam, Discord, Telegram or Deluge?
 
@@ -181,7 +187,7 @@ Go to Terminal & apply this command:
 
 `ujust factory-reset apps-gidro-os`
 
-This will reset settings to factory defaults for Text Editor, Calculator, Clapper, Web & G4Music.
+This will reset settings to factory defaults for Text Editor, Calculator, Clapper, LibreWolf & G4Music.
 
 Deleting app data only for those apps are reverting Gidro-OS modifications, so this additional command is needed.
 
