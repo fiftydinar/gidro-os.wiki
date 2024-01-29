@@ -144,6 +144,8 @@ However, due to nature of AppImages, not all of them are guaranteed to work & au
 
 AppImages are generally portable, with only remaining "app-name" folder being located in $HOME/.config/app-name or in $HOME/.app-name
 
+Location of installed AppImages & it's icons for desktop integration is in $HOME/.AppImages folder. 
+
 AppImage support is not officially endorsed by Gidro-OS & it's only provided partially as is, for reasons mentioned above.
 
 # Should I use "rpm-ostree install" to install some applications?
