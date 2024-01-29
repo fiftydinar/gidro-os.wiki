@@ -146,7 +146,7 @@ Location of installed AppImages & it's icons for desktop integration is in $HOME
 
 AppImages are generally portable, with only remaining "app-name" folders being located in $HOME/.config/app-name or in $HOME/.app-name
 
-Support for detection of fully portable AppImages is tracked [here](https://github.com/mijorus/gearlever/issues/50)
+Support for detection of fully portable AppImages is tracked [here](https://github.com/mijorus/gearlever/issues/50).
 
 AppImage support is not officially endorsed by Gidro-OS & it's only provided partially as is, for reasons mentioned above.
 
