@@ -10,7 +10,7 @@ In "Other search engines" you will find Google icon. Click on it. Right-click on
 
 After that, go to Firefox settings, Search section. Select Google as default search engine (in Private windows too if you prefer).
 
-# How to disable autostart of Steam, Discord, Telegram or Deluge?
+# How to disable autostart of Steam, Discord, Telegram, TutaMail or Deluge?
 
 While I would like this operation to be supported, currently it's not.
 
