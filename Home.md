@@ -136,7 +136,7 @@ If you kept the data that you want to delete now, open Warehouse, hamburger menu
 
 # Should I use AppImages to install some applications?
 
-You can use those if flatpak support for the app is missing.
+You can use those if flatpak support for the app is missing (if it's not available in Gnome Software).
 
 However, due to nature of AppImages, not all of them are guaranteed to work & auto-updates are not supported.
 
