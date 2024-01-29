@@ -134,7 +134,20 @@ Only in some rare cases, when you want to backup some important data, you can ke
 
 If you kept the data that you want to delete now, open Warehouse, hamburger menu, Manage Leftover Data than select which data you want to remove.
 
+# Should I use AppImages to install some applications?
+
+You can use those if flatpak support for the app is missing.
+
+However, due to nature of AppImages, not all of them are guaranteed to work & auto-updates are not supported.
+
+[Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) is included in Gidro-OS for cleaner installation & organization of AppImages.
+
+AppImages are generally portable, with only remaining "app-name" folder being located in $HOME/.config/app-name or in $HOME/.app-name
+
+AppImage support is not officially endorsed by Gidro-OS & it's only provided partially as is, for reasons mentioned above.
+
 # Should I use "rpm-ostree install" to install some applications?
+
 You should not use that, as the primary & only supported installation method for applications is using Gnome Software for installing flatpaks.
 
 It directly collides with the philosophy, usage & reliability of Fedora Silverblue system, which Gidro-OS is based on.
@@ -144,6 +157,7 @@ This process is also called "layering".
 I will not support Github issues which indicate the usage of layering.
 
 # Should I use distroboxes for installation of those applications instead?
+
 That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.
 
 You can use it, but I cannot help around distrobox issues.
@@ -187,7 +201,7 @@ Go to Terminal & apply this command:
 
 `ujust factory-reset apps-gidro-os`
 
-This will reset settings to factory defaults for Text Editor, Calculator, Clapper, LibreWolf & G4Music.
+This will reset settings to factory defaults for Text Editor, Calculator, Clapper, LibreWolf, G4Music & Gear Lever.
 
 Deleting app data only for those apps are reverting Gidro-OS modifications, so this additional command is needed.
 
