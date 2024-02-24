@@ -201,6 +201,16 @@ To revert to defaults, apply this command:
 
 `ujust configure-close-button unhide`
 
+# How to apply "Scheduled nightly reboot" config?
+
+Go to Terminal & apply this command:
+
+`ujust scheduled-reboot enable`
+
+To revert to defaults, apply this command:
+
+`ujust scheduled-reboot disable`
+
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
