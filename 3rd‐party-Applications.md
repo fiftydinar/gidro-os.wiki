@@ -49,19 +49,10 @@ while AppImages config & cache is contained in special `package-name.home` folde
 Gidro-OS aims to solve AppImage support as much as possible by including [Zsync](https://github.com/cph6/zsync) & other related AppImage dependencies.  
 But that is not going to solve the technical limitations of AppImage format itself.
 
-# Should I use "rpm-ostree install" to install some applications?
-
-You should not use that, as the primary & only supported installation method for applications is using Gnome Software for installing flatpaks.
-
-It directly collides with the philosophy, usage & reliability of Fedora Silverblue system, which Gidro-OS is based on.
-
-This process is also called "layering".
-
-I will not support Github issues which indicate the usage of layering.
-
 # Should I use distroboxes for installation of those applications instead?
 
-That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.
+That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.  
+Plus, it clutters the home directory, where it's hard to clean redundant files with random names.
 
 You can use it, but I cannot help around distrobox issues.
 
