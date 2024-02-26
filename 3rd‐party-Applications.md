@@ -49,11 +49,13 @@ while AppImages config & cache is contained in special `package-name.home` folde
 Gidro-OS aims to solve AppImage support as much as possible by including [Zsync](https://github.com/cph6/zsync) & other related AppImage dependencies.  
 But that is not going to solve the technical limitations of AppImage format itself.
 
-# Should I use distroboxes for installation of those applications instead?
+# Can I use distroboxes for installation of those applications too?
 
-That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.  
-Plus, it clutters the home directory, where it's hard to clean redundant files with random names.
+You can use them, but it's still not reliable imo for daily usage & it's the reason it's not deeply integrated into Gidro-OS.  
+I don't like how it clutters the home directory, where it's hard to clean redundant files with random names.
 
-You can use it, but I cannot help around distrobox issues.
+However, I follow the container development closely & I am investigating on using better solutions for GUI & CLI apps.  
+[Homebrew](https://brew.sh/) & [Bluefin-CLI](https://github.com/ublue-os/toolboxes) is something that I'm closely following for CLI apps.  
+For GUI distrobox apps, I follow the development of [BoxBuddy](https://github.com/Dvlv/BoxBuddy), as I like simple UI.
 
-However, users with distroboxes can make issues regarding anything else not related to distrobox.
+Initially, I shipped [Pods](https://github.com/marhkb/pods) for distrobox GUI usage, but I find it too complicated, so I removed it.
