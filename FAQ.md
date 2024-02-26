@@ -6,24 +6,6 @@ Only in some rare cases, when you want to backup some important data, you can ke
 
 If you kept the data that you want to delete now, open Warehouse, hamburger menu, Manage Leftover Data than select which data you want to remove.
 
-# Should I use "rpm-ostree install" to install some applications?
-
-You should not use that, as the primary & only supported installation method for applications is using Gnome Software for installing flatpaks.
-
-It directly collides with the philosophy, usage & reliability of Fedora Silverblue system, which Gidro-OS is based on.
-
-This process is also called "layering".
-
-I will not support Github issues which indicate the usage of layering.
-
-# Should I use distroboxes for installation of those applications instead?
-
-That is a better solution compared to layering, but it's still not reliable for daily usage & it's the reason it's not integrated into Gidro-OS.
-
-You can use it, but I cannot help around distrobox issues.
-
-However, users with distroboxes can make issues regarding anything else not related to distrobox.
-
 # Some guides/advices want me to modify some files in /etc folder. Should I do that?
 
 You should not modify anything inside /etc folder & it's subfolders, as those modifications will override Gidro-OS changes & behavior. This operation is not supported & should be done only by advanced users, who can remember to revert the modifications they did manually to Gidro-OS defaults.
