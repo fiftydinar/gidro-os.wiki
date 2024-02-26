@@ -1,1 +1,1 @@
-Welcome to the gidro-os wiki!
+# Welcome to the Gidro-OS Wiki!
