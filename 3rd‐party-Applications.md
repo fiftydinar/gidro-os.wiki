@@ -1,6 +1,6 @@
 # How to install Linux apps which are not available in Gnome Software?
 
-Installing applications through Gnome Software is highly encouraged as 1st class software support.  
+Installing applications through Gnome Software is highly encouraged for 1st class software support.  
 
 But, if your app is not available in Gnome Software right now, I have a solution.
 
