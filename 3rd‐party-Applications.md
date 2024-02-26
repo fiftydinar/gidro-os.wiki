@@ -40,7 +40,7 @@ Due to nature of AppImages, not all of them are guaranteed to work fully,
 as they are built with backwards-compatibility in mind, which can collide with Fedora Silverblue's newer dependencies.  
 Most if not all AppImages are not built for Fedora Silverblue or regular Fedora as a target, which can potentially cause issues with compatibility.
 
-Tar & deb packages are even worse, as they can't be fully portable like AppImages.  
+Tar & deb packages are even worse.  
 While tar & deb packages can contain needed dependencies like AppImages, they are not guaranteed to be there.
 While with AppImages, bundling dependencies is somewhat standardized operation.  
 Another loss for tar & deb packages is cluttered home directory with config & cache files,  
