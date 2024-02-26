@@ -40,3 +40,22 @@ As an alternative solution, use [Cartridges](https://flathub.org/apps/hu.kramo.C
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
 
 If GPU Screen Recorder does not work for your hardware or you want more functionality, than you have to rely on other software like [OBS](https://flathub.org/apps/com.obsproject.Studio), [Kooha](https://flathub.org/apps/io.github.seadve.Kooha) or built-in Gnome screencast (sorted by performance).
+
+# Should I keep the data when uninstalling an app in Gnome Software/Warehouse or not?
+
+My recommendation is to always delete the data when uninstalling, because this will assure that all app content is properly deleted.
+
+Only in some rare cases, when you want to backup some important data, you can keep the data on uninstall & backup it wherever you want.
+
+If you kept the data that you want to delete now, open Warehouse, hamburger menu, Manage Leftover Data than select which data you want to remove.
+
+# Some guides/advices want me to modify some files in /etc folder. Should I do that?
+
+You should not modify anything inside /etc folder & it's subfolders, as those modifications will override Gidro-OS changes & behavior. This operation is not supported & should be done only by advanced users, who can remember to revert the modifications they did manually to Gidro-OS defaults.
+
+This includes installing anything from copr or other 3rd party repos.
+
+Take a note that you won't get support if you modified some stuff in /etc folder.
+
+Ideally, this would be solved by requiring users to automatically reset /etc modifications done by them.
+But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
