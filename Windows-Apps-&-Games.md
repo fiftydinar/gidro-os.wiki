@@ -1,14 +1,12 @@
 # Why should I use Steam primarily for running Windows games compared to other solutions?
 
-Steam has shader cache precompiling built-in, which can help with some games stuttering (needed rarely these days, thanks to Mesa GPL support).
-
 Steam automatically updates Proton when using Proton Experimental.
 
 Steam automatically manages separate wine prefixes when installing games (which is more reliable).
 
 Steam automatically installs Windows dependencies needed for games (thanks to Steamworks Common Redistributables).
 
-Steam is generally more reliable overall.
+Steam is more reliable overall.
 
 # How to play Windows games using Steam?
 
