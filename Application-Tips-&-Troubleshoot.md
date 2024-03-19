@@ -2,11 +2,9 @@
 
 Go to
 
-https://www.linuxmint.com/searchengines.php
+https://www.linuxmint.com/searchengines/anse.php?sen=Google&c=y
 
-Scroll down.
-
-In "Other search engines" you will find Google icon. Click on it. Right-click on address-bar, Select "Add Google".
+Right-click on address-bar, Select "Add Google".
 
 After that, go to Firefox settings, Search section. Select Google as default search engine (in Private windows too if you prefer).
 
