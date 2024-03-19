@@ -24,6 +24,14 @@ This is a [bug of Steam app](https://github.com/flathub/com.valvesoftware.Steam/
 
 As an alternative solution, use [Cartridges](https://flathub.org/apps/hu.kramo.Cartridges) app, which sorts all your games from various sources in a nice launcher. It has an available search function built into Gnome, so you can search for your game & launch it quickly, without entering the launcher & without having game shortcuts. This makes separation between normal/work apps & gaming apps better for less cluttering experience.
 
+# Why is Steam constantly downloading "new updates" to my games every day?
+
+This is a [bug of Steam app](https://github.com/ValveSoftware/steam-for-linux/issues/10285), which must be solved directly upstream by Valve.
+
+To solve this issue yourself, go to Steam settings, Downloads, untick "Enable Shader Pre-Caching".
+
+This won't affect the performance of the games since GPU driver has native support for it. 
+
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
