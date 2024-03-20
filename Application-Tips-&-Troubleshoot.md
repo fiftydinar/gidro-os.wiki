@@ -32,6 +32,10 @@ To solve this issue yourself, go to Steam settings, Downloads, untick "Enable Sh
 
 This won't affect the performance of the games since GPU driver has native support for it. 
 
+# Why is Rocket League on Steam using outdated Linux version instead of Windows one?
+
+I don't know why this default is not changed either, but you can solve this by going into game Properties, Compatibility & ticking "Force the use of a specific Steam Play compatibility tool". Re-download the game.
+
 # Why should I use included GPU Screen Recorder compared to Gnome screencast, OBS or Kooha?
 
 [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) offers the best recording performance compared to other software on Linux. As it name says, it uses GPU more efficiently than others, even better than OBS. Developer says that performance is similar to Nvidia's Shadowplay without overlay on Windows. It's out-of-the-box experience is set without need for preference changes, unlike OBS. UI is simple, even if it does not use Adwaita design.
