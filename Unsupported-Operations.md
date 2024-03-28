@@ -29,3 +29,60 @@ Take a note that you won't get support if you modified some stuff in /etc folder
 
 Ideally, this would be solved by requiring users to automatically reset /etc modifications done by them.
 But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
+
+# Why are some setting toggles grayed out, I can't change them?
+
+This is because I locked some settings to prevent users changing the options which affect system reliability.
+
+I also locked some settings because they are already offered by something else, to avoid duplicate functionality:
+
+- **Universal Blue auto-updater service** instead of **Gnome Software flatpak + system auto-updater**  
+  Having 2 auto-updaters at the same time is making the system less reliable.  
+  Gnome Software also works better without own auto-updater, because it doesn't constantly refresh metadata & page whenever you want to do anything.  
+  Some minor page refresh is still happening after flatpak app is installed or uninstalled, but it's much better compared to the original behavior.
+
+- **Warehouse "Manage Remotes"** instead of **Gnome Software "Software Repositories"**  
+  Makes Gnome Software strictly app-store focused, while Warehouse is intended for general flatpak customization.
+
+
+Other locked settings:
+
+- **Gnome Software remote preference**  
+  I don't want users to mess with this, as it would greatly affect system reliability.
+
+- **Keyboard XKB options**  
+  To prevent users modifying CapsLock modifier, which is needed to partially fix caps-lock delay.
+
+- **GTK themes**  
+  They are known as unsupported + unreliable in Gnome & they are very easy to break through updates.
+
+- **Icon themes**  
+  They are more reliable, but I am still cautious with them.  
+  The only icon theme I trust is MoreWaita icon theme, which is based on the original Adwaita theme, which I ship by default.
+
+- **Mouse Middle-click paste for GTK apps**  
+  I don't see a reason to ever enable this in any scenario.
+
+- **Remove old trash files**  
+  I don't want this option disabled ever for storage reasons & there is no option to lock "Disable" option. 
+
+- **Mutter check alive timeout**  
+  This is the option which extends "Not responding" dialog to 20s.  
+  I don't want users messing with this option, potentially loosing fix for Valve games frozen loading screen.
+
+Options which I might unlock in the future:
+
+- **Set "Sort folders before files" option in Files**
+
+- **Font options**  
+  Changing font + font hinting option to be more precise.
+
+- **Show weekday in top-bar clock**
+
+- **Keyboard typing delay option**
+
+- **Mouse acceleration profile**
+
+Here's the dconf file which contains all those locked settings:
+
+https://github.com/fiftydinar/gidro-os/blob/main/config/files/usr/etc/dconf/db/local.d/locks/00-gidro-lock
