@@ -23,6 +23,8 @@ Solution was using BlueBuild (formerly Universal Blue's startingpoint) for makin
 BlueBuild allows me to build my own vision of how Fedora Silverblue should look like without affecting the reliability of the system.  
 If some update fails, it fails in the GitHub cloud, not on the booted system!
 
+# Vision
+
 Now let's talk about my vision.
 
 I intend Gidro-OS to be easy to use for every user, no matter if it's the average or advanced user.  
@@ -32,7 +34,7 @@ System & user layer must be cleanly separated in order to provide reliable & enj
 For my outlined vision, Fedora Silverblue with Gnome DE fits much better than Fedora Kinoite with KDE or others.  
 I intend to avoid Windows-like clones in terms of layout, because I find that kind of user experience subpar compared to Gnome workflow.
 
-What are the current issues that I wanted to solve?
+# Issues that I wanted to solve
 
 Fedora UX issues:
 - Shipping inferior Fedora flatpak remote instead of Flathub as default
