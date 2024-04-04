@@ -34,7 +34,7 @@ System & user layer must be cleanly separated in order to provide reliable & enj
 For my outlined vision, Fedora Silverblue with Gnome DE fits much better than Fedora Kinoite with KDE or others.  
 I intend to avoid Windows-like clones in terms of layout, because I find that kind of user experience subpar compared to Gnome workflow.
 
-## Issues which I wanted to solve
+## Issues which I intend to solve
 
 Fedora UX issues:
 - Shipping inferior Fedora flatpak remote instead of Flathub as default
