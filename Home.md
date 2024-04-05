@@ -40,8 +40,8 @@ Fedora UX issues:
 - Shipping inferior Fedora flatpak remote instead of Flathub as default
 - No needed proprietary drivers & codecs by default due to FOSS politics
 - Disabled RPMFusion repo by default due to reason above
-- No auto-updates by default for both system & user apps
-- No easy configuration of OS in some areas instead of writing commands manually
+- No auto-updates by default for user apps & system
+- No easy configuration of OS in understandable 1-liner commands instead of writing unknown commands manually  
 - Lack of some downstream high quality packages which improve hardware enablement
 - etc.
 
