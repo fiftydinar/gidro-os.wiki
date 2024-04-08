@@ -58,7 +58,7 @@ Gnome DE issues:
 - Gnome not shipping some useful & frequently used settings by default
 - etc.
 
-I also implemented other modifications which are not solved by either Universal Blue base image or Gnome DE.  
+I also implemented other modifications which are not solved by either Universal Blue base image or Gnome DE fixes.  
 
 Other issues:
 - Still wanting the additional hardware enablement as much as possible
