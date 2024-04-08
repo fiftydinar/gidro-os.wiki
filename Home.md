@@ -29,7 +29,7 @@ Now let's talk about my vision.
 
 I intend Gidro-OS to be easy to use for every user, no matter if it's the average or advanced user.  
 Desktop experience should be usefully-minimal, nothing more, nothing less.  
-System & user layer must be cleanly separated in order to provide reliable & enjoyable experience.  
+System & user layer must be cleanly separated in every aspect in order to provide reliable & enjoyable experience.  
 Of course, there will be some personal touch to the image, mostly in terms of design & looks.
 
 For my outlined vision, Fedora Silverblue with Gnome DE fits much better than Fedora Kinoite with KDE or others.  
