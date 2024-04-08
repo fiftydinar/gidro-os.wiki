@@ -27,7 +27,7 @@ If some update fails, it fails in the GitHub cloud, not on the booted system!
 
 Now let's talk about my vision.
 
-I intend Gidro-OS to be easy to use for every user, no matter if it's the average or advanced user.  
+I intend Gidro-OS to be easy to use for every user, no matter if it's the regular or advanced user.  
 Desktop experience should be usefully-minimal, nothing more, nothing less.  
 System & user layer must be cleanly separated in every aspect in order to provide reliable & enjoyable experience.  
 Of course, there will be some personal touch to the image, mostly in terms of design & looks.
@@ -64,5 +64,5 @@ Other issues:
 - Still wanting the additional hardware enablement as much as possible
 - Still wanting to implement more useful shortcut commands as much as possible
 - Lack of some useful tweaks for performance & app compatibility, while still remaining secure
-- Lack of some higher quality default apps, which would cover frequent usecases much better
+- Lack of some higher quality default apps, which would cover frequent usecases much better  
 - etc.
