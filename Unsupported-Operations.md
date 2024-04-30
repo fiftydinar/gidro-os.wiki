@@ -70,19 +70,6 @@ Other locked settings:
   This is the option which extends "Not responding" dialog to 20s.  
   I don't want users messing with this option, potentially loosing fix for Valve games frozen loading screen.
 
-Options which I might unlock in the future:
-
-- **Set "Sort folders before files" option in Files**
-
-- **Font options**  
-  Changing font + font hinting option to be more precise.
-
-- **Show weekday in top-bar clock**
-
-- **Keyboard typing delay option**
-
-- **Mouse acceleration profile**
-
 Here's the dconf file which contains all those locked settings:
 
 https://github.com/fiftydinar/gidro-os/blob/main/config/files/usr/etc/dconf/db/local.d/locks/00-gidro-lock
