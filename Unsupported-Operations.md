@@ -30,6 +30,19 @@ Take a note that you won't get support if you modified some stuff in /etc folder
 Ideally, this would be solved by requiring users to automatically reset /etc modifications done by them.
 But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
 
+# Custom filesystem partitioning layout other than the default is not supported
+
+Modifying the default partition layout that is used in Gidro-OS/Fedora Silverblue is not supported.
+
+Reason for this is that some issues can arise if some non-optimal partition layout is used.
+
+Example of this is Chris Titus Tech's video on YouTube where he installed Bazzite custom image  
+with dirty $HOME partition on separate drive, which was also used by previous Linux distributions before.  
+This is not a recommended practice to do on any Linux distribution, as $HOME should be always clean when trying new image/distro.  
+What happened is that KDE broke because of dirty `.cache` folder, which contained incompatible older KDE cache for latest KDE version.
+
+https://youtu.be/lvUQVFE5lIU
+
 # Why are some setting toggles grayed out, I can't change them?
 
 This is because I locked some settings to prevent users changing the options which affect system reliability.
