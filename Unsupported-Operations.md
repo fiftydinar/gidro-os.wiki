@@ -41,7 +41,7 @@ with dirty $HOME partition on separate drive, which was also used by previous Li
 This is not a recommended practice to do on any Linux distribution, as $HOME should be always clean when trying new image/distro.  
 What happened is that KDE broke because of dirty `.cache` folder, which contained incompatible older KDE cache for latest KDE version.
 
-Link to the video:
+Link to the video:  
 https://youtu.be/lvUQVFE5lIU
 
 # Why are some setting toggles grayed out, I can't change them?
