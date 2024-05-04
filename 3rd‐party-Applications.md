@@ -44,7 +44,8 @@ Overall, I don't recommend using AppImages at all.
 
 [FlatImage](https://github.com/ruanformigoni/flatimage)
 
-This app-format is interesting.  
+This app-format is interesting.
+
 It tries to be portable & universally compatible by shipping a Linux distribution, application & its dependencies inside a compressed image.  
 This is a much better & truly working approach compared to the AppImages.  
 It partially integrates with the system by recognizing default apps through `mime`.  
