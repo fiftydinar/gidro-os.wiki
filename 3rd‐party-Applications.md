@@ -53,6 +53,9 @@ FlatImage can use Arch, Ubuntu or Alpine images (Alpine is known to be small in 
 
 However, it's very big in size & it's still a relatively new format that is work-in-progress, so it takes time for it to mature in terms of features & reliability.
 
+Of course, FlatImages are not aimed to replace flatpaks, but to be used aside from flatpaks.  
+Especially if you need the app portability, which flatpaks can't offer.
+
 My opinion is that the future of this app-format is bright, as it's a good concept imo.
 
 [Conty](https://github.com/Kron4ek/Conty) also exists, but it's focus is not to be the new app-image format, but to be used as a app container for specific purposes.
