@@ -53,4 +53,4 @@ FlatImage can use Arch, Ubuntu or Alpine images (Alpine is known to be small in 
 
 However, it's very big in size & it's still a relatively new format that is work-in-progress, so it takes time for it to mature in terms of features & reliability.
 
-[Conty](https://github.com/Kron4ek/Conty) also exists, but it's focus is not to be the new app-image format, but to be used as a app container for specific usage.
+[Conty](https://github.com/Kron4ek/Conty) also exists, but it's focus is not to be the new app-image format, but to be used as a app container for specific purposes.
