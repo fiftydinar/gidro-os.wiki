@@ -47,7 +47,7 @@ Overall, I don't recommend using AppImages at all.
 This app-format is interesting.  
 It tries to be portable & universally compatible by shipping a Linux distribution, application & its dependencies inside a compressed image.  
 It partially integrates with the system by recognizing default apps through `mime`.  
-It also has some permission management.
+It also uses sandbox & has some permission management.
 
 FlatImage can use Arch, Ubuntu or Alpine images (Alpine is known to be small in size, which makes it great to use as a base).
 
