@@ -51,7 +51,7 @@ This is a much better & truly working approach compared to the AppImages.
 It partially integrates with the system by recognizing default apps through `mime`.  
 It also uses sandbox & has some permission management.
 
-FlatImage can use Arch, Ubuntu or Alpine images (Alpine is known to be small in size, which makes it great to use as a base).
+FlatImage can use Arch, Ubuntu or Alpine images as a base (Alpine is known to be small in size, which makes it greatly suitable to use as a base).
 
 However, it's very big in size & it's still a relatively new format that is work-in-progress, so it takes time for it to mature in terms of features & reliability.
 
