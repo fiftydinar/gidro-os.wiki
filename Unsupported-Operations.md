@@ -91,3 +91,5 @@ Other locked settings:
 Here's the dconf file which contains all those locked settings:
 
 https://github.com/fiftydinar/gidro-os/blob/main/config/files/usr/etc/dconf/db/local.d/locks/00-gidro-lock
+
+If you're really bothered by it & you're an advanced user, I can recommend using [BlueBuild](https://blue-build.org/), to make your own custom image with the desired changes (with my image as a base).
