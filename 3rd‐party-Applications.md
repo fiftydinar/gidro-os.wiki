@@ -20,8 +20,8 @@ It's up to the developer to make the application in superior flatpak app-format.
 AppImage claims this statement: "Linux apps that run anywhere", which is absolutely false.  
 It only includes small part of dependencies inside the binary, which are only tested on specific older version of Ubuntu.  
 So good amount of the libraries are used from the host (OS), if they're available.  
-The version of the libraries used from the host (OS) is not tested with the application & it can cause app to malfunction.  
-If some library is not available either in the app or in the host (OS), but app expects it, than app will fail to work.  
+The version of the libraries used from the host (OS) are not tested with the application & it can cause app to malfunction.  
+If some library is not available either in the app or in the host (OS), but the app expects it, than app will fail to work.  
 Result: Some AppImages fail to run on Fedora Silverblue/Gidro-OS.  
 
 Some distributions don't ship libfuse2 by default anymore, like Ubuntu.  
