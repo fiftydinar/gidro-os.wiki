@@ -19,6 +19,8 @@ This process is also called "layering".
 
 I will not support Github issues which indicate the usage of layering.
 
+Instead, I recommend making your own custom image with [BlueBuild](https://blue-build.org/), with your desired changes.
+
 # Some guides/advices want me to modify some files in /etc folder. Should I do that?
 
 You should not modify anything inside /etc folder & it's subfolders, as those modifications will override Gidro-OS changes & behavior. This operation is not supported & should be done only by advanced users, who can remember to revert the modifications they did manually to Gidro-OS defaults.
