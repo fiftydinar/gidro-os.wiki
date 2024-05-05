@@ -9,8 +9,6 @@ It is more annoying that you have to constantly open those affected apps for not
 This would get solved if upstream offered universal notification service which all apps would use & which Android devices have implemented.
 That way, apps are only running minimally enough to ping the notification service when needed & do not run fully, wasting resources, like now.
 
-If you're really bothered by it & you're an advanced user, I can recommend using [BlueBuild](https://blue-build.org/), to make your own custom image with the desired changes (with my image as a base).
-
 # Should I use "rpm-ostree install" to install some applications?
 
 You should not use that, as the primary & only supported installation method for applications is using Gnome Software for installing flatpaks.
@@ -21,8 +19,6 @@ This process is also called "layering".
 
 I will not support Github issues which indicate the usage of layering.
 
-If you really want to use `rpm-ostree install` & you're an advanced user, I can recommend using [BlueBuild](https://blue-build.org/), to make your own custom image with the desired changes (with my image as a base).
-
 # Some guides/advices want me to modify some files in /etc folder. Should I do that?
 
 You should not modify anything inside /etc folder & it's subfolders, as those modifications will override Gidro-OS changes & behavior. This operation is not supported & should be done only by advanced users, who can remember to revert the modifications they did manually to Gidro-OS defaults.
@@ -31,8 +27,6 @@ Take a note that you won't get support if you modified some stuff in /etc folder
 
 Ideally, this would be solved by requiring users to automatically reset /etc modifications done by them.
 But that is not currently supported & [upstream needs to jump in with the fix.](https://github.com/containers/bootc/pull/137)
-
-If you really want to modify/add files in `/etc` & you're an advanced user, I can recommend using [BlueBuild](https://blue-build.org/), to make your own custom image with the desired changes (with my image as a base).
 
 # Custom filesystem partitioning layout other than the default is not supported
 
@@ -91,5 +85,3 @@ Other locked settings:
 Here's the dconf file which contains all those locked settings:
 
 https://github.com/fiftydinar/gidro-os/blob/main/config/files/usr/etc/dconf/db/local.d/locks/00-gidro-lock
-
-If you're really bothered by it & you're an advanced user, I can recommend using [BlueBuild](https://blue-build.org/), to make your own custom image with the desired changes (with my image as a base).
