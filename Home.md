@@ -48,7 +48,7 @@ Fedora UX issues:
 
 Universal Blue solves those issues with base images.
 
-However, due to Fedora Silverblue using vanila Gnome DE, I find that there are other issues too that are related to Gnome.
+However, due to Fedora Silverblue using vanila Gnome DE, I find that there are other issues too that are related to Gnome, which I solved or intend to solve.
 
 Gnome DE issues:
 - Gnome Software being unreliable & utterly slow
