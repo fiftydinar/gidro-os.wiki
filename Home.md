@@ -35,7 +35,11 @@ Of course, there will be some personal touch to the image, mostly in terms of de
 For my outlined vision, Fedora Silverblue with Gnome DE fits much better than Fedora Kinoite with KDE or others.  
 I intend to avoid Windows-like clones in terms of layout, because I find that kind of user experience subpar compared to Gnome workflow.
 
-## Issues which I intend to solve
+Note that minimal & usefully-minimal experience is an important distinction, since I want to provide great experience out-of-the-box, without need of the user to manually select & install essential applications, while letting him optionally choose the less important ones in 1st-time setup.  
+
+My intended "usefully-minimal experience is highlighted in section below.
+
+### Issues which I intend to solve
 
 Fedora UX issues:
 - Shipping inferior Fedora flatpak remote instead of Flathub as default
@@ -61,7 +65,7 @@ I also implemented other modifications which are not solved by either Universal 
 
 Other issues:
 - Still wanting the additional hardware enablement as much as possible
-- Still wanting to implement more useful shortcut commands as much as possible
+- Still wanting to implement more useful shortcut commands as much as possible, while not affecting the system reliability
 - Lack of some useful tweaks for performance & app compatibility, while still remaining secure
-- Lack of some higher quality default apps, which would cover frequent usecases much better  
+- Lack of some higher quality default user applications, which would cover frequent usecases much better  
 - etc.
