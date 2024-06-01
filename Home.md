@@ -37,7 +37,7 @@ I intend to avoid Windows-like clones in terms of layout, because I find that ki
 
 Note that minimal & usefully-minimal experience is an important distinction, since I want to provide great experience out-of-the-box, without need of the user to manually select & install essential applications, while letting him optionally choose the less important ones in 1st-time setup.  
 
-My intended "usefully-minimal experience is highlighted in section below.
+My intended "usefully-minimal experience" is highlighted in section below.
 
 ### Issues which I intend to solve
 
