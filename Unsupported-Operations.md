@@ -85,3 +85,9 @@ Other locked settings:
 Here's the dconf file which contains all those locked settings:
 
 https://github.com/fiftydinar/gidro-os/blob/main/config/files/usr/etc/dconf/db/local.d/locks/00-gidro-lock
+
+# Changing default shell globally using `chsh`
+
+Doing this will break current scripts which are written in Bash shell language (which is the default shell).
+
+Change default shell inside terminal emulator instead.
