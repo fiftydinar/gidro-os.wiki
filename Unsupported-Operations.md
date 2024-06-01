@@ -72,11 +72,11 @@ Other locked settings:
   They are more reliable, but I am still cautious with them.  
   The only icon theme I trust is MoreWaita icon theme, which is based on the original Adwaita theme, which I ship by default.
 
-- **Mouse Middle-click paste for GTK apps**  
-  I don't see a reason to ever enable this in any scenario.
+- **Mouse middle-click paste for GTK apps**  
+  I don't see a reason to ever enable this under any scenario.
 
 - **Remove old trash files**  
-  I don't want this option disabled ever for storage reasons & there is no option to lock "Disable" option. 
+  I don't want this option disabled ever for storage + privacy reasons & there is no way to lock "Disable" option only. 
 
 - **Mutter check alive timeout**  
   This is the option which extends "Not responding" dialog to 20s.  
