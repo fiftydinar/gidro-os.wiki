@@ -63,4 +63,4 @@ Especially if you need the app portability, which flatpaks can't offer.
 
 My opinion is that the future of this app-format is bright, as it's a good concept.
 
-[Conty](https://github.com/Kron4ek/Conty) also exists, but it's focus is not to be the new app-image format, but to be used as an-app container for specific purposes.
+[Conty](https://github.com/Kron4ek/Conty) also exists, but it's focus is not to be the new app-image format, but to be used as an app-container for specific purposes.
