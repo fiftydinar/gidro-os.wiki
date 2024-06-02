@@ -91,3 +91,7 @@ https://github.com/fiftydinar/gidro-os/blob/main/config/files/usr/etc/dconf/db/l
 Doing this will break current scripts which are written in Bash shell language (which is the default shell).
 
 Change default shell inside terminal emulator instead.
+
+# Using X11 session
+
+Wayland is the only supported session & it will be removed soon by default in Fedora Silverblue (which means on Gidro-OS also).
