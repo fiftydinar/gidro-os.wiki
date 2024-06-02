@@ -1,13 +1,3 @@
-# How to apply "Hide GRUB text output on boot" config?
-
-Go to Terminal & apply this command:
-
-`ujust configure-grub hide`
-
-To revert to defaults, apply this command:
-
-`ujust configure-grub unhide`
-
 # How to apply "Hide close button from windows" config?
 
 Go to Terminal & apply this command:
