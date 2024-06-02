@@ -94,6 +94,7 @@ Change default shell inside terminal emulator instead.
 
 # Using X11 session
 
-Wayland is the only supported + default session & X11 will be removed soon by default in Fedora Silverblue 41 (around 15th October 2024).
+Wayland is the only supported + default session & X11 will be removed soon by default in Fedora Silverblue 41  
+(around 15th October 2024).
 
 Gidro-OS will simply follow the suit of Fedora Silverblue, since it's based on it (on Universal Blue variant of it).
