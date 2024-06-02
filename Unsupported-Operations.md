@@ -94,4 +94,4 @@ Change default shell inside terminal emulator instead.
 
 # Using X11 session
 
-Wayland is the only supported session & it will be removed soon by default in Fedora Silverblue (which means on Gidro-OS also).
+Wayland is the only supported session & X11 will be removed soon by default in Fedora Silverblue (which means on Gidro-OS also).
