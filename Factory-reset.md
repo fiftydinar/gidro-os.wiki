@@ -4,6 +4,33 @@ Go to Terminal & apply this command:
 
 `ujust factory-reset gnome-extensions`
 
+This resets all Gnome extensions settings to defaults.
+
+# How to reset all OS settings to factory defaults?
+
+Go to Terminal & apply this command:
+
+`ujust factory-reset settings`
+
+This resets all OS settings to defaults.
+
+# How to reset all Gidro-OS modified settings to factory defaults?
+
+Go to Terminal & apply this command:
+
+`ujust factory-reset gidro-os-settings`
+
+This is useful if you don't want to reset other customizations that you did to the default Gnome experience.  
+So it only resets the settings which are modified by Gidro-OS compared to the default Gnome experience.
+
+# How to reset all apps to factory defaults?
+
+Go to Terminal & apply this command:
+
+`ujust factory-reset apps`
+
+This will uninstall all flatpaks that you installed, including their data.
+
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
@@ -16,7 +43,7 @@ Deleting app data only for those apps are reverting Gidro-OS modifications, so t
 
 This will not delete app data for those apps, so it is safe to use in all conditions.
 
-# How to reset everything in Gidro-OS to factory defaults?
+# How to reset everything in Gidro-OS to factory defaults, including settings & app data?
 
 Go to Terminal & apply this command:
 
