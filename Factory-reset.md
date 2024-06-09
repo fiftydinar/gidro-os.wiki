@@ -1,3 +1,9 @@
+# How to reset settings for all Gnome extensions?
+
+Go to Terminal & apply this command:
+
+`ujust factory-reset gnome-extensions`
+
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
 Go to Terminal & apply this command:
