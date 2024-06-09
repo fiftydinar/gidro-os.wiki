@@ -29,7 +29,8 @@ Go to Terminal & apply this command:
 
 `ujust factory-reset apps`
 
-This will uninstall all flatpaks that you installed, including their data.
+This will uninstall all flatpaks that you installed, including their data.  
+It also applies custom Gidro-OS defaults to Text Editor, Calculator, Clapper, LibreWolf, G4Music & Folio.
 
 # How to reset settings for modified Gidro-OS apps to factory defaults?
 
