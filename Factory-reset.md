@@ -26,4 +26,4 @@ Restart your system.
 
 Take in mind that "factory-reset all" of Gidro-OS is not actually reseting everything. It resets everything as much as possible in current state.
 
-Currently, it won't restore /etc folder to default state if modified & it won't restore "Home" directory to defaults, including its config & dotfiles (your personal data in "Home" remains).
+Currently, it won't restore /etc folder to default state if modified, it won't clean out /var & it won't restore "Home" directory to defaults, including its config & dotfiles (your personal data in "Home" remains).
