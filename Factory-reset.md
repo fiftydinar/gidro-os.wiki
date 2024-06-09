@@ -37,8 +37,9 @@ Go to Terminal & apply this command:
 
 `ujust factory-reset apps-gidro-os`
 
-This will reset settings to factory defaults for Text Editor, Calculator, Clapper, LibreWolf, G4Music & Folio,  
-which are modified in Gidro-OS
+This will reset settings to factory defaults for Text Editor, Calculator, Clapper, LibreWolf, G4Music & Folio.
+
+Those apps are modified in Gidro-OS compared to their defaults, so this is useful if you want to reset settings for those apps.
 
 # How to reset everything in Gidro-OS to factory defaults, including settings & app data?
 
