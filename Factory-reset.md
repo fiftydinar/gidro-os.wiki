@@ -18,7 +18,7 @@ This resets all OS settings to defaults.
 
 Go to Terminal & apply this command:
 
-`ujust factory-reset gidro-os-settings`
+`ujust factory-reset settings-gidro-os`
 
 This is useful if you don't want to reset other customizations that you did to the default Gnome experience.  
 So it only resets the settings which are modified by Gidro-OS compared to the default Gnome experience.
