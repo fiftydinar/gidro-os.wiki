@@ -1,4 +1,4 @@
-# How to disable autostart of Steam, Discord, Telegram, TutaMail or Deluge?
+# How to disable autostart of Steam, Discord, ArmCord, Telegram, TutaMail or Deluge?
 
 While I would like this operation to be supported, currently it's not.
 
